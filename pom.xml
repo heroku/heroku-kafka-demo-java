@@ -9,7 +9,7 @@
   <url>http://maven.apache.org</url>
 
   <properties>
-    <dropwizard.version>5.0.2</dropwizard.version>
+    <dropwizard.version>5.0.3</dropwizard.version>
   </properties>
 
   <build>
@@ -88,7 +88,7 @@
     <dependency>
       <groupId>ch.qos.logback</groupId>
       <artifactId>logback-classic</artifactId>
-      <version>1.6.8</version>
+      <version>1.6.10</version>
     </dependency>
 
     <dependency>
